@@ -1,0 +1,42 @@
+body{
+    margin: 0px;
+}
+
+.flexNav{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    text-align: center;
+
+}
+
+.navItem {
+    background-color:darkgrey;
+    padding: 1em 2em;
+}
+
+.navItem:hover {
+    background-color:rgb(211, 210, 210);
+}
+
+
+
+.flexbox {
+    display: flex;
+    list-style: none;
+    flex-direction: column;
+    text-align: center;
+    padding: 2em;
+    background-color:aqua;
+}
+
+.flexItem {
+    background-color: darkgrey;
+    height: 100px;
+    margin: 2px 10px;
+    padding: 1em 2em;
+}
+
+.flexItem:hover {
+    background-color:rgb(211, 210, 210);
+}

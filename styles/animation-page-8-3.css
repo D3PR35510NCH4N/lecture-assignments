@@ -1,0 +1,114 @@
+body{
+                    margin-top: 100px;
+                margin-bottom: 100px;
+                margin-right: 150px;
+                margin-left: 300px;
+                margin: rgb(209, 220, 230);
+
+                padding-top: 100+100px;
+                padding-bottom: 100+100px;
+                padding-right: 150+100px;
+                padding-left: 300+100px;
+                padding: rgb(230, 239, 247);
+
+                background-color: rgb(230, 230, 230);
+}
+
+p{
+    color:rgb(100, 100, 100);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+a:link{
+    color: rgb(100, 100, 100);
+    text-decoration: none;
+}
+
+a:visited{
+    color: rgb(100, 100, 100);
+    text-decoration: none;
+}
+
+
+
+/* part of assignment */
+
+.slide{
+    width: 100px;
+    height: 100px;
+    background: #ba4fcf;
+    animation-name: boxSlide;
+    animation-duration: 3s;
+    animation-iteration-count: 1;
+    animation-delay: .5s;
+}
+
+@keyframes boxSlide{
+    0%{
+        transform: translateX(0px) translateY(0px) rotate(0deg);
+        background: #ba4fcf;
+        
+    }
+
+    25%{
+        transform: translateX(300px) translateY(0px) rotate(360deg);
+        background: #c180e6;
+    }
+
+    50%{
+        transform: translateX(300px) translateY(300px) rotate(720deg);
+        background: #ddb7f3;
+    }
+
+    75%{
+        transform: translateX(0px) translateY(300px) rotate(360deg);
+        background: #c180e6;
+    }
+
+    100%{
+        transform: translateX(0px) translateY(0px) rotate(0deg);
+        background: #ba4fcf;
+    }
+}
+
+
+
+.slide1{
+    margin-top: -100px;
+    width: 100px;
+    height: 100px;
+    background: #514fcf;
+    animation-name: boxSlide2;
+    animation-duration: 3s;
+    animation-iteration-count: 1;
+    animation-delay: .5s;
+}
+
+    @keyframes boxSlide2{
+    0%{
+        transform: translateX(0px) translateY(0px) rotate(0deg);
+        background: #514fcf;
+        
+    }
+
+    25%{
+        transform: translateX(0px) translateY(300px) rotate(360deg);
+        background: #8f80e6;
+    }
+
+    50%{
+        transform: translateX(300px) translateY(300px) rotate(720deg);
+        background: #c0b7f3;
+    }
+
+    75%{
+        transform: translateX(300px) translateY(0px) rotate(360deg);
+        background: #8f80e6;
+    }
+
+    100%{
+        transform: translateX(0px) translateY(0px) rotate(0deg);
+        background: #514fcf;
+    }
+}

@@ -1,0 +1,33 @@
+.container{
+    display: flex;
+    flex-direction: row;
+}
+
+
+.card {
+    border: 2px solid lightgray;
+    padding: 1em;
+    width: min-content;
+    margin: 1em;
+}
+
+.card__title {
+    font-size: 24px;
+}
+
+.card__text {
+    font-size: 24px;
+    text-align: wrap;
+}
+
+.card__button {
+    background-color: #121212;
+    padding: 1em;
+    border-radius: 20%;
+    width: min-content;
+    color: #efefef;
+}
+
+.card__button:hover {
+    background-color: #969696;
+}

@@ -1,0 +1,76 @@
+.container {
+    display: grid;
+    grid-template-areas: 
+    "header header header"
+    "menu main right"
+    "footer footer footer"
+    ;
+    grid-template-columns: 1fr 3fr 1fr;
+    gap: 10px;
+    padding: 10px;
+}
+
+.container div {
+    background-color: #e6e6e6;
+    padding: 10px;
+}
+
+.container div.header {
+    grid-area: header;
+    text-align: center;
+    border: 0.3em dashed #797979;
+}
+
+.container div.menu {
+    grid-area: menu;
+    text-align: center;
+    border: 0.3em dashed #a3a3a3;
+}
+
+.container div.main {
+    grid-area: main;
+    text-align: center;
+    border: 0.3em dashed #c7c7c7;
+}
+
+.container div.right {
+    grid-area: right;
+    text-align: center;
+    border: 0.3em dashed #a3a3a3;
+}
+
+.container div.footer {
+    grid-area: footer;
+    text-align: center;
+    border: 0.3em dashed #797979;
+}
+
+
+
+/* image with max width */
+
+.img1 {
+    width: 100%;
+    max-width: 800px;
+    padding: 10px;
+}
+
+
+
+/* responcive background */
+
+.changing-background {
+    padding: 20px;
+}
+
+@media only screen and (max-width: 600px) {
+    .changing-background {background: #ff0000;}
+}
+
+@media only screen and (min-width: 601px) {
+    .changing-background {background: #0000ff;}
+}
+
+@media only screen and (min-width: 959px) {
+    .changing-background {background: #00ff00;}
+}
