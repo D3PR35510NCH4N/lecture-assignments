@@ -63,11 +63,11 @@
     padding: 20px;
 }
 
-@media only screen and (max-width: 600px) {
+@media only screen and (max-width: 700px) {
     .changing-background {background: #ff0000;}
 }
 
-@media only screen and (min-width: 601px) {
+@media only screen and (min-width: 701px) {
     .changing-background {background: #0000ff;}
 }
 
